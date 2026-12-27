@@ -1,4 +1,4 @@
-# Comparing news coverage
+# News Comparison Prototype
 
 An early Next.js prototype for reading several accounts of one event. Open a story to compare headlines, then explore how the mix of publishers changes across the feed.
 
